@@ -3,12 +3,6 @@
 
 <p align="center">   <img src="https://komarev.com/ghpvc/?username=yashvinodraghuvanshi&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" /> </p>
 
-<p align="center">
-  <a href="https://github-profile-trophy.vercel.app/?username=yashvinodraghuvanshi">
-    <img src="https://github-profile-trophy.vercel.app/?username=yashvinodraghuvanshi&theme=darkhub&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-  </a>
-</p>
-
 💫 About Me
 
 💻 Software Engineer working with C#, .NET, ASP.NET Core, and SQL.
